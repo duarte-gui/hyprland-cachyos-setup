@@ -1,0 +1,5 @@
+# Backups gerados pelo script
+.config-backup-*/
+
+# Logs
+*.log
